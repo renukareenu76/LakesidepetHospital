@@ -10,6 +10,16 @@
       { "t": 112, "text": "Ask us whether Solensia is right for your cat" }
     ]
   },
+    "0zyNzDtBCfI": {
+  "note": "Puppy/dog vaccinations (Purina) — cut at 1:32 before the subscribe/purina.com outro",
+  "cues": [
+    { "t": 1,  "text": "Puppies get some immunity from their mother — but it fades fast" },
+    { "t": 20, "text": "That's why the puppy vaccine series matters" },
+    { "t": 40, "text": "Three rounds, spaced weeks apart, through about 16 weeks" },
+    { "t": 62, "text": "Adult dogs need boosters to stay protected" },
+    { "t": 80, "text": "Ask us what your dog is due for" }
+  ]
+},
 
   "KOwz25N3vag": {
     "note": "Cytopoint (Zoetis). Asset URL: clip.html?v=KOwz25N3vag&start=1&end=100&cc=0&pos=top — captions off because the auto-captions never spell Cytopoint correctly. Duration 100s.",
@@ -20,15 +30,6 @@
       { "t": 73, "text": "Roscoe, before and after" },
       { "t": 88, "text": "Ask us whether Cytopoint is right for your dog" }
     ]
-  },
-  "0zyNzDtBCfI": {
-  "note": "Puppy/dog vaccinations (Purina) — cut at 1:32 before the subscribe/purina.com outro",
-  "cues": [
-    { "t": 1,  "text": "Puppies get some immunity from their mother — but it fades fast" },
-    { "t": 20, "text": "That's why the puppy vaccine series matters" },
-    { "t": 40, "text": "Three rounds, spaced weeks apart, through about 16 weeks" },
-    { "t": 62, "text": "Adult dogs need boosters to stay protected" },
-    { "t": 80, "text": "Ask us what your dog is due for" }
-  ]
-}
+  }
+
 }
